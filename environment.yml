@@ -1,0 +1,56 @@
+name: bootcamp
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.12
+  - pip
+
+  # Core data libraries
+  - numpy
+  - pandas
+  - scipy
+
+  # Visualization
+  - matplotlib
+  - seaborn
+
+  # Performance & large-scale processing
+  - pyarrow
+  - dask
+  - modin
+  - numba
+
+  # I/O & data integration
+  - sqlalchemy
+  - requests
+  - openpyxl
+
+  # Logging & configuration
+  - loguru
+  - python-dotenv
+  - pydantic
+
+  # Development & testing
+  - jupyterlab
+  - ipykernel
+  - pytest
+
+  # Storage & Databases
+  - fastparquet
+  - h5py
+  - sqlite
+  - duckdb
+
+  # Documentation / notebooks
+  - nbformat
+  - nbconvert
+
+  # Pinned to ensure reproducibility
+  - pip:
+      - dvc
+      - prefect
+      - black
+      - ruff
+      - jupytext

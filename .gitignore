@@ -1,0 +1,70 @@
+# ----------------------------------------
+# GENERAL
+# ----------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.pyo
+.DS_Store
+*.log
+.env
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.cache/
+tmp/
+temp/
+
+# ----------------------------------------
+# DATA
+# ----------------------------------------
+data/raw/*
+data/processed/*
+data/outputs/*
+!data/.gitkeep
+
+# ----------------------------------------
+# NOTEBOOKS & OUTPUTS
+# ----------------------------------------
+*.nbconvert.ipynb
+*.checkpoint.ipynb
+*.bak
+*.swp
+*.out
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.parquet
+
+# ----------------------------------------
+# ENVIRONMENTS
+# ----------------------------------------
+.env
+.venv/
+venv/
+env/
+env.bak/
+*.yml.lock
+*.yaml.lock
+
+# ----------------------------------------
+# TESTS & REPORTS
+# ----------------------------------------
+htmlcov/
+coverage.xml
+.cache/
+pytest_cache/
+reports/
+
+# ----------------------------------------
+# GIT & DOCS
+# ----------------------------------------
+# Keep only human-readable docs
+docs/_build/
+site/
+*.pdf
+*.docx
+*.pptx
